@@ -91,6 +91,19 @@ qu'Andy dit ou écrit lui-même passe avant les comptages de `gouts.py`.
   expliquées en légende), signes médicaux sur la peau, calculs de calories,
   extraits de médias, humour sans conseil, promotions.
 
+## Bilan du 30/11/2026 (aucun nouveau choix dans le catalogue)
+
+- **Catalogue :** pas de nouveau clic depuis le 09/11 : #017 à #033 restent
+  sans avis.
+- **En conversation :** le 14/11, Andy a demandé ce qu'il devait tourner (les
+  7 reels « À monter » plus son planning). Le 24/11, il a demandé le montage
+  du #004 (tableau du sommeil « habitude → effet ») et l'a validé le 26/11.
+  Ça confirme le format « tableau à enregistrer » sur la santé et
+  l'hygiène de vie, à faire sans tournage.
+- **Changé pour la sélection du 30/11 :** rien dans la recherche (pas de
+  nouveau signal). Les tableaux, listes et classements santé faciles à
+  refaire sans tournage passent devant.
+
 ## Règles appliquées à la sélection
 
 - Un sujet, un format ou un compte écarté au moins 2 fois sans jamais être
