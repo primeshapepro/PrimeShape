@@ -103,6 +103,13 @@ qu'Andy dit ou écrit lui-même passe avant les comptages de `gouts.py`.
 - **Changé pour la sélection du 30/11 :** rien dans la recherche (pas de
   nouveau signal). Les tableaux, listes et classements santé faciles à
   refaire sans tournage passent devant.
+- **Sélection du 30/11 (#034 à #038) :** 5 reels seulement sur 24 viraux.
+  Les autres étaient des séances ou des défis à suivre, des promos, des
+  extraits télé, un tableau des organes en double du #018 et un sujet hors
+  marque. Retenus : l'histoire des 10 000 pas (médecin face caméra), le
+  tableau avant / après séance de @jointhehurd, deux infographies à
+  enregistrer (contenu à refaire entièrement) et une liste d'erreurs avant
+  la séance.
 
 ## Règles appliquées à la sélection
 
