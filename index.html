@@ -522,6 +522,7 @@ footer { position: relative; z-index: 2; background: var(--noir); border-top: 1p
 .sent-bar i { display: block; height: 100%; width: 100%; background: var(--vert); transform-origin: left; transform: scaleX(0); }
 .sent.run .sent-bar i { animation: bar var(--wait, 5s) linear forwards; }
 @keyframes bar { to { transform: scaleX(1); } }
+  /* Boutons aimantés et halo vert qui suit la souris sur les cartes : ordinateur avec souris seulement */ @property --so { syntax: '<number>'; inherits: false; initial-value: 0; } @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) { .btn { transition: background-color 0.25s var(--ease), color 0.25s var(--ease), box-shadow 0.25s var(--ease), transform 0.25s var(--ease), translate 0.35s var(--ease); } .panel, .rv-card { background-image: radial-gradient(480px circle at var(--sx, 50%) var(--sy, 50%), rgba(74, 163, 110, calc(0.16 * var(--so))), transparent 70%); transition: --so 0.5s var(--ease); } .panel:hover, .rv-card:hover { --so: 1; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
@@ -1092,6 +1093,8 @@ footer { position: relative; z-index: 2; background: var(--noir); border-top: 1p
     });
   });
 
+  /* ---------- Boutons aimantés et halo des cartes (ordinateur avec souris seulement) ---------- */ if (!reduce && window.matchMedia('(hover: hover) and (pointer: fine)').matches) { d.querySelectorAll('.btn:not(.reel-x)').forEach(function (b) { b.addEventListener('pointermove', function (e) { var r = b.getBoundingClientRect(); b.style.translate = (((e.clientX - r.left) / r.width - 0.5) * 20).toFixed(1) + 'px ' + (((e.clientY - r.top) / r.height - 0.5) * 12).toFixed(1) + 'px'; }); b.addEventListener('pointerleave', function () { b.style.translate = ''; }); }); d.addEventListener('pointermove', function (e) { var c = e.target.closest ? e.target.closest('.panel, .rv-card') : null; if (!c) return; var r = c.getBoundingClientRect(); c.style.setProperty('--sx', Math.round(e.clientX - r.left) + 'px'); c.style.setProperty('--sy', Math.round(e.clientY - r.top) + 'px'); }, { passive: true }); }
+  
   /* ---------- Boucle unique : tout ce qui suit le défilement ---------- */
   var bar = d.getElementById('bar'), hero = d.getElementById('top'), heroVid = d.getElementById('heroVid');
   var work = d.getElementById('seance'), workPanel = d.getElementById('workPanel');
