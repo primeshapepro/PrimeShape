@@ -118,6 +118,15 @@ qu'Andy dit ou écrit lui-même passe avant les comptages de `gouts.py`.
 - **Changé pour la sélection du 14/12 :** rien dans la recherche, faute de
   signal. Même priorité que le 30/11 : tableaux, listes et classements santé
   faciles à refaire sans tournage.
+- **Sélection du 14/12 (#039 à #046) :** 8 reels sur 52 viraux. 4 santé à
+  refaire sans tournage (classement de coach des habitudes, tableau de
+  l'heure du coucher, comparaison ❌ / ✅ de la position pour dormir,
+  infographie « bien vieillir »), 2 formats pour la série « Le parcours »
+  (débat sur le métier de coach, moment de coaching filmé) et 2 exercices
+  expliqués (un exercice sur une chaise, une série « jour 5/24 »). Écartés :
+  séances à suivre (dont le « 6 h assis » de @good_mouv, désormais à
+  1,2 million de vues), promos, recettes, signes médicaux, extraits télé,
+  contenus hors marque ou en espagnol.
 
 ## Règles appliquées à la sélection
 
