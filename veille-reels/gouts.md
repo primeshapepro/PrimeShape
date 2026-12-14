@@ -111,6 +111,14 @@ qu'Andy dit ou écrit lui-même passe avant les comptages de `gouts.py`.
   enregistrer (contenu à refaire entièrement) et une liste d'erreurs avant
   la séance.
 
+## Bilan du 14/12/2026 (aucun nouveau choix dans le catalogue)
+
+- **Catalogue :** toujours aucun clic depuis le 09/11 : #017 à #038 restent
+  sans avis. Pas de nouvelle demande en conversation non plus.
+- **Changé pour la sélection du 14/12 :** rien dans la recherche, faute de
+  signal. Même priorité que le 30/11 : tableaux, listes et classements santé
+  faciles à refaire sans tournage.
+
 ## Règles appliquées à la sélection
 
 - Un sujet, un format ou un compte écarté au moins 2 fois sans jamais être
