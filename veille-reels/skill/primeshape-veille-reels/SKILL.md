@@ -94,7 +94,7 @@ langue : l'anglais lui va autant que le français.
 ### Un montage (« fais le montage du #007 » et ses rushs)
 
 1. **Retrouver le reel.** `references.json` donne le code et le lien ; la fiche
-   `reels/<code>` du catalogue (ArtifactData, `get`) donne l'accroche, le
+   `reels/<code>` du catalogue (`db_get`) donne l'accroche, le
    « pourquoi ça marche » et « ta version ».
 2. **Récupérer la vidéo de référence.** Les liens vidéo d'Instagram expirent en
    quelques jours : relance `apify~instagram-reel-scraper` avec le lien du reel

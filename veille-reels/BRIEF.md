@@ -110,7 +110,7 @@ Quand Andy dit « fais le montage du #007 » et envoie ses rushs :
 6. Le dossier de travail peut être vidé d'un jour à l'autre : ranger le script
    qui construit le montage dans `veille-reels/montages/<NNN-sujet>/` (ce dépôt
    est public : seulement le texte du montage, jamais les rushs d'Andy), et
-   la vidéo finale dans les fichiers du catalogue (Artifact, `asset: true`),
+   la vidéo finale dans les fichiers du catalogue (`upload_asset`),
    en notant son adresse dans le README du montage.
 
 ## La sélection de chaque lundi
@@ -141,12 +141,13 @@ les autres lundis, la tâche s'arrête tout de suite.
    (format dans `preparer.py`, avec `sujet`, `format` et `langue` pour que le
    bilan des goûts suivant puisse comparer), puis lance
    `python3 veille-reels/preparer.py vignettes AAAA-MM-JJ`.
-5. Claude envoie les vignettes dans les fichiers du catalogue (Artifact,
-   `asset: true`), note leurs adresses dans un `images.json`, puis lance
+5. Claude envoie les vignettes dans les fichiers du catalogue (outils
+   claude-artifacts, `upload_asset`, slug `c236e195-5266-4273-b65b-81418ed8b7f5`),
+   note leurs adresses dans un `images.json`, puis lance
    `python3 veille-reels/preparer.py fiches AAAA-MM-JJ images.json`, qui
    numérote les nouveaux reels et met à jour `references.json`.
 6. Claude écrit les fiches dans `reels` et la fiche de la semaine dans
-   `semaines` (ArtifactData, en un seul lot), ajoute à `config.json` les
+   `semaines` (`db_write_files`, en un seul lot), ajoute à `config.json` les
    comptes découverts qui ressemblent à ce qu'Andy garde, et termine
    `gouts.md` par une ligne datée sur ce qui a changé.
 

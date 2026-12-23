@@ -25,8 +25,10 @@ contient que des liens publics.
 1. Se mettre sur la branche `claude/vigilant-cannon-mgk68t`.
 2. Relever le compte : `apify~instagram-reel-scraper`, `username: ["primeshapefr"]`,
    `resultsLimit: 10`, résultats bruts dans un `reels.json` (environ 0,03 $).
-3. Récupérer la référence : ArtifactData `get` de `suivi-excel/courant` avec
-   `out_dir`, puis `python3 veille-reels/suivi_stockage.py deballer <json> <xlsx>`.
+3. Récupérer la référence : `db_get` de `suivi-excel/courant` (outils
+   claude-artifacts, slug du catalogue `c236e195-5266-4273-b65b-81418ed8b7f5`,
+   `as_file: true`), garder le champ `data` de la ligne du fichier dans un
+   `courant.json`, puis `python3 veille-reels/suivi_stockage.py deballer <json> <xlsx>`.
 4. `python3 veille-reels/suivi.py etat <xlsx> <reels.json>` : reels absents du
    suivi et chiffres à relever.
 5. S'il n'y a rien à faire, s'arrêter là : une ligne, pas de fichier envoyé.
@@ -44,8 +46,8 @@ contient que des liens publics.
    puis recalculer avec LibreOffice (skill xlsx, `scripts/recalc.py`) :
    0 erreur exigée.
 8. `suivi_stockage.py empaqueter`, écrire dans `suivi-excel/courant`
-   (ArtifactData `set`, `file_path`, `if_version`), relire et redéballer pour
-   vérifier le md5.
+   (`db_write_files`, op `set`, `ifVersion` = version lue à l'étape 3), relire et
+   redéballer pour vérifier le md5.
 9. Commit et push de `suivi-correspondances.json`.
 10. Envoyer le fichier à Andy (SendUserFile, `status: proactive`) avec un message
     court : ce qui a été ajouté, les chiffres relevés, et ce qu'il reste à
